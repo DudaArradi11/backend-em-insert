@@ -2,9 +2,9 @@
  
 ## Identificação
  
-Nome do aluno:
-Turma:
-Data:
+Nome do aluno: Maria Eduarda Arradi Beneis
+Turma: 3° ano B ensino médio
+Data: 15/05/2026
  
 ---
  
@@ -12,7 +12,7 @@ Data:
  
 Cole abaixo o link do seu repositório:
  
-https://github.com/SEU_USUARIO/backend-em-insert
+https://github.com/DudaArradi11/backend-em-insert
  
 ---
  
@@ -26,7 +26,8 @@ git remote -v
  
 Cole abaixo o resultado:
  
-cole aqui o resultado do comando
+origin  https://github.com/DudaArradi11/backend-em-insert.git (fetch)
+origin  https://github.com/DudaArradi11/backend-em-insert.git (push)
  
 ---
  
@@ -38,7 +39,14 @@ git log --oneline
  
 Cole abaixo o resultado:
  
-cole aqui o resultado do comando
+7ad03ed (HEAD -> main) Adiciona evidencias das partes 1 e 2
+8d0c9d6 Atualiza rota raiz com pesquisa por data
+2f5d713 (origin/main) Configura projeto insert
+4ffe899 Rename project section from 'Parte 2' to 'Insert'
+ea330b7 Inserção de 3 registros de leituras
+dba6585 Filtra Leituras por data
+ba38040 Update DB_PASSWORD in .env-exemplo
+3a9d2b0 Commit inicial
  
 O resultado deve mostrar commits como:
  
